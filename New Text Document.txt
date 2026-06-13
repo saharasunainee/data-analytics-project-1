@@ -1,0 +1,11 @@
+Project: Data Cleaning & Preparation
+
+Domain: Data Analytics
+
+Tasks Completed:
+- Removed duplicate data
+- Handled missing values
+- Corrected data formats
+
+Tools Used:
+Microsoft Excel
